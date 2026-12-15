@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.1.0",
+  "updated_at": "2026-12-09",
+  "source": "docs/research/04-track2-etsy-wall-art-hub-business-report.md + 2026-12-09 functional audit",
+  "output_defaults": {
+    "format": "jpeg",
+    "colorspace": "srgb",
+    "dpi": 300,
+    "etsy_direct_max_file_mb": 19.2,
+    "etsy_hard_limit_mb": 20.0,
+    "etsy_max_attachments": 5,
+    "jpeg_quality_search_min": 65,
+    "jpeg_quality_search_max": 94,
+    "delivery_pdf_max_kb": 500,
+    "size_chart_px": { "width": 2000, "height": 2000 },
+    "batch_upload_max_files": 20,
+    "min_recommended_effective_dpi": 180
+  },
+  "fit_modes": [
+    "focal_point_crop",
+    "gallery_matte_white_border",
+    "safe_micro_scale_3pct"
+  ],
+  "ratios": [
+    {
+      "id": "ratio_2x3",
+      "label": "2:3 Ratio",
+      "max_print_size": "24x36 in",
+      "width_px": 7200,
+      "height_px": 10800,
+      "supported_frames": ["4x6", "6x9", "8x12", "12x18", "16x24", "20x30", "24x36 in"],
+      "filename_suffix": "2x3_Ratio_up_to_24x36in_300DPI.jpg"
+    },
+    {
+      "id": "ratio_3x4",
+      "label": "3:4 Ratio",
+      "max_print_size": "18x24 in",
+      "width_px": 5400,
+      "height_px": 7200,
+      "supported_frames": ["6x8", "9x12", "12x16", "15x20", "18x24 in"],
+      "filename_suffix": "3x4_Ratio_up_to_18x24in_300DPI.jpg"
+    },
+    {
+      "id": "ratio_4x5",
+      "label": "4:5 Ratio",
+      "max_print_size": "16x20 in",
+      "width_px": 4800,
+      "height_px": 6000,
+      "supported_frames": ["4x5", "8x10", "12x15", "16x20 in"],
+      "filename_suffix": "4x5_Ratio_up_to_16x20in_300DPI.jpg"
+    },
+    {
+      "id": "ratio_11x14",
+      "label": "11:14 Ratio",
+      "max_print_size": "11x14 in",
+      "width_px": 3300,
+      "height_px": 4200,
+      "supported_frames": ["5.5x7", "11x14 in"],
+      "filename_suffix": "11x14_Ratio_up_to_11x14in_300DPI.jpg"
+    },
+    {
+      "id": "iso_a_series",
+      "label": "ISO International (A1-A5)",
+      "max_print_size": "A1",
+      "width_px": 7016,
+      "height_px": 9933,
+      "supported_frames": ["A5", "A4", "A3", "A2", "A1"],
+      "filename_suffix": "ISO_A_Series_up_to_A1_300DPI.jpg"
+    },
+    {
+      "id": "ratio_1x1",
+      "label": "1:1 Square Ratio",
+      "max_print_size": "20x20 in",
+      "width_px": 6000,
+      "height_px": 6000,
+      "supported_frames": ["8x8", "10x10", "12x12", "16x16", "20x20 in"],
+      "filename_suffix": "1x1_Square_up_to_20x20in_300DPI.jpg"
+    },
+    {
+      "id": "frame_tv_16x9",
+      "label": "16:9 Samsung Frame TV 4K",
+      "max_print_size": "4K UHD Display",
+      "width_px": 3840,
+      "height_px": 2160,
+      "supported_frames": ["Samsung Frame TV 4K UHD"],
+      "filename_suffix": "Samsung_Frame_TV_4K_3840x2160.jpg"
+    }
+  ]
+}

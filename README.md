@@ -1,0 +1,62 @@
+# Etsy Digital Wall Art 300 DPI Pixel Dimensions Chart (US + EU ISO A1–A5 + Frame TV 4K) & Sharp <19.2MB Script
+
+[![Try Free Browser DPI Checker](https://img.shields.io/badge/Free_1s_DPI_Check-WallArtDrop-1e4d3b)](https://wallartdrop.com/?utm_source=github&utm_medium=repo&utm_campaign=etsy_300dpi_guide)
+
+Complete 2026 technical reference for Etsy digital wall art sellers, designers, and developers automating printable wall art exports:
+- Exact **300 DPI sRGB pixel dimensions** for all 6 standard print ratios (`2:3`, `3:4`, `4:5`, `11:14`, `ISO A1–A5`, `1:1`) + **Samsung Frame TV 4K** (`3840×2160`).
+- Free Node.js + `sharp (libvips)` script that fixes **Canva's 96 DPI metadata bug** and binary-searches JPEG quality to stay cleanly under **Etsy's 20 MB per-file upload limit**.
+- Zero-unzip mobile buyer delivery architecture (no more Google Drive ZIP complaints on iPhone, and no `$39–$159/mo + $1/GB` hosting bills).
+
+> **Want a zero-code browser tool instead of running scripts locally?**  
+> - **Instant 1-second browser DPI preflight (no login):** [wallartdrop.com/tools/etsy-20mb-limit-delivery](https://wallartdrop.com/tools/etsy-20mb-limit-delivery?utm_source=github&utm_medium=repo&utm_campaign=etsy_300dpi_guide)  
+> - **Live 6-language zero-unzip iPhone buyer demo (`EN/DE/FR/ES/IT/NL`):** [wallartdrop.com/d/demo-botanical-set](https://wallartdrop.com/d/demo-botanical-set?utm_source=github&utm_medium=repo&utm_campaign=etsy_300dpi_guide)  
+> *(Disclosure: Maintained by the maker of WallArtDrop. Early adopters get 50% OFF first order with code `WALLART50`.)*
+
+---
+
+## 1. Exact 2026 Etsy Printable Wall Art 300 DPI Pixel Chart
+
+| Ratio Family | Max Print Size | 300 DPI Exact Pixels | Supported Buyer Frames |
+| :--- | :--- | :--- | :--- |
+| **2:3 Ratio** | `24 × 36 in` | `7200 × 10800 px` | `4×6"`, `6×9"`, `8×12"`, `10×15"`, `12×18"`, `16×24"`, `20×30"`, `24×36"` |
+| **3:4 Ratio** | `18 × 24 in` | `5400 × 7200 px` | `6×8"`, `9×12"`, `12×16"`, `15×20"`, `18×24"` |
+| **4:5 Ratio** | `16 × 20 in` | `4800 × 6000 px` | `4×5"`, `8×10"`, `12×15"`, `16×20"`, `40×50 cm` |
+| **11:14 Ratio** | `11 × 14 in` | `3300 × 4200 px` | `11×14"` |
+| **ISO A-Series (EU/UK)** | `A1 (594 × 841 mm)` | `7016 × 9933 px` | `A5`, `A4`, `A3`, `A2`, `A1`, `50×70 cm` |
+| **1:1 Square** | `20 × 20 in` | `6000 × 6000 px` | `8×8"`, `10×10"`, `12×12"`, `16×16"`, `20×20"` |
+| **Samsung Frame TV 4K** | `16:9 4K UHD` | `3840 × 2160 px` | Samsung The Frame 32"–85" |
+
+Machine-readable JSON included: [`etsy-wall-art-ratios-2026.json`](./etsy-wall-art-ratios-2026.json).
+
+---
+
+## 2. Etsy Filename & DPI Gotchas
+
+1. **70-character filename cap:** Etsy rejects or corrupts files with >70 chars or non-ASCII diacritics (`é`, `ß`, `ø`). Fold diacritics and keep filenames `≤ 68` ASCII chars.
+2. **Canva 96 DPI bug:** Canva exports often carry `96 DPI` EXIF density tags, triggering "Low Resolution" warnings at Walgreens/CVS kiosks even when pixel dimensions are huge. Always explicitly stamp `300 DPI` + `sRGB` profile.
+
+---
+
+## 3. Free Node.js + `sharp` Export Script (`export-etsy-300dpi.mjs`)
+
+```bash
+npm install sharp
+node export-etsy-300dpi.mjs ./master-artwork.png ./output
+```
+
+See [`export-etsy-300dpi.mjs`](./export-etsy-300dpi.mjs) for the full binary-search `<19.2 MB` progressive JPEG + `mozjpeg` fallback implementation.
+
+---
+
+## Related Free Browser Guides & Calculators
+
+- [Etsy 20 MB Digital Download Limit Fix](https://wallartdrop.com/tools/etsy-20mb-limit-delivery?utm_source=github&utm_medium=repo&utm_campaign=etsy_300dpi_guide)
+- [Batch Resize Etsy Wall Art to 300 DPI](https://wallartdrop.com/tools/batch-resize-etsy-wall-art-300dpi?utm_source=github&utm_medium=repo&utm_campaign=etsy_300dpi_guide)
+- [SendOwl Alternative for Etsy Sellers (Zero Per-GB Fees)](https://wallartdrop.com/tools/sendowl-alternative-etsy?utm_source=github&utm_medium=repo&utm_campaign=etsy_300dpi_guide)
+- [Samsung Frame TV 4K Art Resizer](https://wallartdrop.com/tools/samsung-frame-tv-art-resizer?utm_source=github&utm_medium=repo&utm_campaign=etsy_300dpi_guide)
+- [EU & UK ISO A1–A5 + Square Print Ratios Guide](https://wallartdrop.com/tools/square-and-iso-a1-a5-etsy-print-ratios?utm_source=github&utm_medium=repo&utm_campaign=etsy_300dpi_guide)
+
+*Independent open reference — not affiliated with Etsy, Canva, Samsung, or SendOwl.*
+
+## License
+MIT
