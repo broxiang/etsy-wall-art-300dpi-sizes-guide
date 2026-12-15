@@ -60,3 +60,13 @@ See [`export-etsy-300dpi.mjs`](./export-etsy-300dpi.mjs) for the full binary-sea
 
 ## License
 MIT
+
+---
+
+## Multilingual Guides & Live Mobile Delivery Demos (EN · DE · FR · ES · IT · NL)
+
+- **English Step-by-Step Guide (DEV.to)**: [How Etsy Digital Wall Art Sellers Beat the 20MB Limit, Fix Canva 96 DPI Exports & Stop iPhone ZIP Refund Messages](https://dev.to/broxiang/how-etsy-digital-wall-art-sellers-beat-the-20mb-limit-fix-canva-96-dpi-exports-stop-iphone-zip-37h4)
+- **Español (DIN A1–A5 a 300 DPI)**: [Cómo superar el límite de 20 MB en Etsy para láminas digitales 300 DPI sin ZIP](https://dev.to/broxiang/como-superar-el-limite-de-20-mb-en-etsy-para-laminas-digitales-300-dpi-din-a1-a5-sin-enviar-zips-464n)
+- **Interactive Zero-Unzip iPhone Buyer Portal Demos (Zero Login)**:
+  - [English (US Frames)](https://wallartdrop.com/d/demo-botanical-set?lang=en&utm_source=github&utm_medium=readme&utm_campaign=eu_multilingual) · [Deutsch (DIN A1–A5 + dm/CEWE)](https://wallartdrop.com/d/demo-botanical-set?lang=de&utm_source=github&utm_medium=readme&utm_campaign=eu_multilingual) · [Français (A1–A5)](https://wallartdrop.com/d/demo-botanical-set?lang=fr&utm_source=github&utm_medium=readme&utm_campaign=eu_multilingual) · [Español (DIN A1–A5)](https://wallartdrop.com/d/demo-botanical-set?lang=es&utm_source=github&utm_medium=readme&utm_campaign=eu_multilingual)
+- **66-Second YouTube Walkthrough**: [How to Beat Etsy's 20MB File Limit for Printable Wall Art (300 DPI + iPhone Delivery)](https://youtu.be/BVrxh9aVnlw)
