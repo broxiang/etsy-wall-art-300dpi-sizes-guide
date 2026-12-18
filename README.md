@@ -1,8 +1,8 @@
 # Etsy Digital Wall Art 300 DPI Pixel Dimensions Chart (US + EU ISO A1–A5 + Frame TV 4K) & Sharp <19.2MB Script
 
-[![Try Free Browser DPI Checker](https://img.shields.io/badge/Free_1s_DPI_Check-WallArtDrop-1e4d3b)](https://wallartdrop.com/?utm_source=github&utm_medium=repo&utm_campaign=etsy_300dpi_guide) [![Product Hunt Launch Dec 17](https://img.shields.io/badge/Product_Hunt-Launching_Dec_17-da552f)](https://www.producthunt.com/products/wallartdrop)
+[![Try Free Browser DPI Checker](https://img.shields.io/badge/Free_1s_DPI_Check-WallArtDrop-1e4d3b)](https://wallartdrop.com/?utm_source=github&utm_medium=repo&utm_campaign=etsy_300dpi_guide) [![Live 6-Language Buyer Demo](https://img.shields.io/badge/Live_iPhone_Buyer_Demo-6_Languages-0d7a5f)](https://wallartdrop.com/d/demo-botanical-set?utm_source=github&utm_medium=repo&utm_campaign=etsy_300dpi_guide)
 
-> 🚀 **WallArtDrop is launching on Product Hunt on Dec 17!** Test the live 6-language zero-unzip iPhone buyer portal (`EN/DE/FR/ES/IT/NL`) without signing up, and grab **50% OFF** with launch code `WALLART50`.
+> 💡 **Selling Etsy Duo (112 MB) or Triptych (147 MB) Wall Art Sets?** Stop sending Google Drive ZIP links that trigger *"can't scan for viruses"* alerts and iPhone unzip complaints. Test the live 6-language zero-unzip buyer portal (`EN/DE/FR/ES/IT/NL`) without signing up, and grab **50% OFF** with launch code `WALLART50` (through Dec 31, 2026).
 
 Complete 2026 technical reference for Etsy digital wall art sellers, designers, and developers automating printable wall art exports:
 - Exact **300 DPI sRGB pixel dimensions** for all 6 standard print ratios (`2:3`, `3:4`, `4:5`, `11:14`, `ISO A1–A5`, `1:1`) + **Samsung Frame TV 4K** (`3840×2160`).
@@ -67,7 +67,9 @@ MIT
 
 ## Multilingual Guides & Live Mobile Delivery Demos (EN · DE · FR · ES · IT · NL)
 
-- **English Step-by-Step Guide (DEV.to)**: [How Etsy Digital Wall Art Sellers Beat the 20MB Limit, Fix Canva 96 DPI Exports & Stop iPhone ZIP Refund Messages](https://dev.to/broxiang/how-etsy-digital-wall-art-sellers-beat-the-20mb-limit-fix-canva-96-dpi-exports-stop-iphone-zip-37h4)
+- **English Step-by-Step Guides (DEV.to)**:
+  - [How to Deliver Etsy Duo & Triptych Wall Art Bundles Over 20MB in 2026 Without Google Drive Virus Warnings or SendOwl Overage Fees](https://dev.to/broxiang/how-to-deliver-etsy-duo-triptych-wall-art-bundles-over-20mb-in-2026-without-google-drive-virus-4e0m)
+  - [How Etsy Digital Wall Art Sellers Beat the 20MB Limit, Fix Canva 96 DPI Exports & Stop iPhone ZIP Refund Messages](https://dev.to/broxiang/how-etsy-digital-wall-art-sellers-beat-the-20mb-limit-fix-canva-96-dpi-exports-stop-iphone-zip-37h4)
 - **Español (DIN A1–A5 a 300 DPI)**: [Cómo superar el límite de 20 MB en Etsy para láminas digitales 300 DPI sin ZIP](https://dev.to/broxiang/como-superar-el-limite-de-20-mb-en-etsy-para-laminas-digitales-300-dpi-din-a1-a5-sin-enviar-zips-464n)
 - **Interactive Zero-Unzip iPhone Buyer Portal Demos (Zero Login)**:
   - [English (US Frames)](https://wallartdrop.com/d/demo-botanical-set?lang=en&utm_source=github&utm_medium=readme&utm_campaign=eu_multilingual) · [Deutsch (DIN A1–A5 + dm/CEWE)](https://wallartdrop.com/d/demo-botanical-set?lang=de&utm_source=github&utm_medium=readme&utm_campaign=eu_multilingual) · [Français (A1–A5)](https://wallartdrop.com/d/demo-botanical-set?lang=fr&utm_source=github&utm_medium=readme&utm_campaign=eu_multilingual) · [Español (DIN A1–A5)](https://wallartdrop.com/d/demo-botanical-set?lang=es&utm_source=github&utm_medium=readme&utm_campaign=eu_multilingual)
