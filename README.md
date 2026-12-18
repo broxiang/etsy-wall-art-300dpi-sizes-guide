@@ -74,6 +74,7 @@ MIT
 - **Interactive Zero-Unzip iPhone Buyer Portal Demos (Zero Login)**:
   - [English (US Frames)](https://wallartdrop.com/d/demo-botanical-set?lang=en&utm_source=github&utm_medium=readme&utm_campaign=eu_multilingual) · [Deutsch (DIN A1–A5 + dm/CEWE)](https://wallartdrop.com/d/demo-botanical-set?lang=de&utm_source=github&utm_medium=readme&utm_campaign=eu_multilingual) · [Français (A1–A5)](https://wallartdrop.com/d/demo-botanical-set?lang=fr&utm_source=github&utm_medium=readme&utm_campaign=eu_multilingual) · [Español (DIN A1–A5)](https://wallartdrop.com/d/demo-botanical-set?lang=es&utm_source=github&utm_medium=readme&utm_campaign=eu_multilingual)
 - **YouTube Walkthroughs & Quick Fix Shorts**:
+  - [79s Tutorial (16:9): How to Deliver Etsy Duo & Triptych Wall Art Over 20MB (No Google Drive Virus Warning 2026)](https://youtu.be/_er30KbweqI)
   - [66s Tutorial: Beat Etsy's 20MB File Limit for Printable Wall Art (300 DPI + iPhone Delivery)](https://youtu.be/BVrxh9aVnlw)
   - [Short: Why Print Shops Flag Canva Wall Art As Low Resolution (96 DPI Trap)](https://youtube.com/shorts/8tai7mu8n8c)
   - [Short: Stop Paying $39-$159/mo + $1/GB For Etsy Wall Art Delivery](https://youtube.com/shorts/wg_-w18KsPI)
